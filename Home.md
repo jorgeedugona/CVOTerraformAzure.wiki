@@ -4,7 +4,7 @@ Welcome to the CVOTerraformAzure wiki!
 * [Install Azure CLI on Linux](https://docs.microsoft.com/en-us/cli/azure/install-azure-cli-linux?pivots=dnf) <br />
 * [Install Terraform](https://learn.hashicorp.com/tutorials/terraform/install-cli) <br />
 * [Create an account in Cloud Central](https://cloud.netapp.com/) <br />
-* [Allow outbound internet access to the connector](https://docs.netapp.com/us-en/occm/reference_networking_aws.html#outbound-internet-access) <br />
+* [Allow outbound internet access to the connector](https://docs.netapp.com/us-en/occm/reference_networking_azure.html#outbound-internet-access) <br />
 * [Authentication Token with Cloud Central](https://services.cloud.netapp.com/refresh-token) <br />
 
 
@@ -16,21 +16,21 @@ Welcome to the CVOTerraformAzure wiki!
   <img src="https://github.com/jorgeedugona/CVOTerraForm/blob/main/images/TerraformUploadFiles.PNG?raw=true" alt="Files"/>
 </p>
 
-**4.** Generate and copy an authentication Token from this link [Refresh-Token](https://services.cloud.netapp.com/refresh-token/).  <br />
+**2.** Generate and copy an authentication Token from this link [Refresh-Token](https://services.cloud.netapp.com/refresh-token/).  <br />
 
 ### Cloud Central Token <br />
 <p align="center">
   <img src="https://github.com/jorgeedugona/CVOTerraForm/blob/main/images/RefreshTokenGenerator.png?raw=true" alt="Token"/>
 </p>
 
-**5.** Configure the AWS Access key, Secret key, region and file output format using the command `aws configure`.  <br />
+**3.** Authenticate with your Azure credentials using `az login`.  <br />
 
-### AWS configuration <br />
+### Azure Authentication <br />
 <p align="center">
-  <img src="https://github.com/jorgeedugona/CVOTerraForm/blob/main/images/TerraformAWSConfigure.PNG?raw=true" alt="AWS configuration"/>
+  <img src="" alt="Azure Authentication"/>
 </p>
 
-**6.** Enter the AWS region, VPC-ID, Subnet-ID and Token from Cloud Central in the **"terraform.tfvars"**.  <br />
+**4.** Enter the AWS region, VPC-ID, Subnet-ID and Token from Cloud Central in the **"terraform.tfvars"**.  <br />
 
 ### Variables in terraform.tfvars <br />
 <p align="center">
