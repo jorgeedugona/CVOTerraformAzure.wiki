@@ -61,11 +61,10 @@ Welcome to the CVOTerraformAzure wiki!
 
 ### Variables in terraform.tfvars <br />
 <p align="center">
-  <img src="https://github.com/jorgeedugona/CVOTerraForm/blob/main/images/TerraformVariableFile1.PNG?raw=true" alt="Variables"/>
+  <img src="https://github.com/jorgeedugona/CVOTerraformAzure/blob/main/images/AzureCVOTerraformVariableFileCM.PNG" alt="Variables"/>
 </p>
 
-
-**7.** Initialize the terraform providers using `terraform init` command.  <br />
+**6.** Initialize the terraform providers using `terraform init` command.  <br />
 
 ### Terraform init <br />
 <p align="center">
