@@ -25,12 +25,39 @@ Welcome to the CVOTerraformAzure wiki!
 
 **3.** Authenticate with your Azure credentials using `az login`.  <br />
 
-### Azure Authentication <br />
+### Azure Authentication step 1 <br />
 <p align="center">
-  <img src="" alt="Azure Authentication"/>
+  <img src="https://github.com/jorgeedugona/CVOTerraformAzure/blob/main/images/AzureCVOazlogin.PNG" alt="Azure Authentication"/>
 </p>
 
-**4.** Enter the AWS region, VPC-ID, Subnet-ID and Token from Cloud Central in the **"terraform.tfvars"**.  <br />
+### Azure Authentication step 2<br />
+<p align="center">
+  <img src="https://github.com/jorgeedugona/CVOTerraformAzure/blob/main/images/AzureCVOazlogin1.PNG" alt="Azure Authentication"/>
+</p>
+
+### Azure Authentication step 3<br />
+<p align="center">
+  <img src="https://github.com/jorgeedugona/CVOTerraformAzure/blob/main/images/AzureCVOazlogin2.PNG" alt="Azure Authentication"/>
+</p>
+
+### Azure Authentication step 4<br />
+<p align="center">
+  <img src="https://github.com/jorgeedugona/CVOTerraformAzure/blob/main/images/AzureCVOazlogin3.PNG" alt="Azure Authentication"/>
+</p>
+
+### Azure Authentication step 5<br />
+<p align="center">
+  <img src="https://github.com/jorgeedugona/CVOTerraformAzure/blob/main/images/AzureCVOazlogin4.PNG" alt="Azure Authentication"/>
+</p>
+
+**4.** Copy the Account ID from Cloud Manager SaaS account.   <br />
+
+### Click on Account Dropdown -> Manage Account ->  Account ID  <br />
+<p align="center">
+  <img src="https://github.com/jorgeedugona/CVOTerraformAzure/blob/main/images/AzureCVOAccountID.PNG" alt="Azure Authentication"/>
+</p>
+
+**5.** Enter the Token, Location, Azure Subscription ID, Company Name, Resource Group Name, VNet Name, Subnet Name, Account ID, Public IP Address True/False, Username and Password  in the **"terraform.tfvars"**.  <br />
 
 ### Variables in terraform.tfvars <br />
 <p align="center">
