@@ -108,3 +108,8 @@
 <p align="center">
   <img src="https://github.com/jorgeedugona/CVOTerraformAzure/blob/main/images/AzureCVOTerraformDeployment1.PNG" alt=""/>
 </p>
+
+### Deployment completed <br />
+<p align="center">
+  <img src="https://github.com/jorgeedugona/CVOTerraformAzure/blob/main/images/AzureCVOPortalVMOCCM.PNG" alt=""/>
+</p>
