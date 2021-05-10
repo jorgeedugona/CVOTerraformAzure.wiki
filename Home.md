@@ -1,4 +1,4 @@
-Welcome to the CVOTerraformAzure wiki!
+1. Deploying Cloud Connector using Terraform
 
 ## Prerequisites to Install Cloud Manager Connector in Azure: <br />
 * [Install Azure CLI on Linux](https://docs.microsoft.com/en-us/cli/azure/install-azure-cli-linux?pivots=dnf) <br />
