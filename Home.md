@@ -1,6 +1,6 @@
 Welcome to the CVOTerraformAzure wiki!
 
-## Prerequisites to Install Cloud Manager Connector: <br />
+## Prerequisites to Install Cloud Manager Connector in Azure: <br />
 * [Install Azure CLI on Linux](https://docs.microsoft.com/en-us/cli/azure/install-azure-cli-linux?pivots=dnf) <br />
 * [Install Terraform](https://learn.hashicorp.com/tutorials/terraform/install-cli) <br />
 * [Create an account in Cloud Central](https://cloud.netapp.com/) <br />
