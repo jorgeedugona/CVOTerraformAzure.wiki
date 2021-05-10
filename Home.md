@@ -74,42 +74,35 @@ Welcome to the CVOTerraformAzure wiki!
   <img src="https://github.com/jorgeedugona/CVOTerraformAzure/blob/main/images/AzureCVOTerraformVariableFileCM.PNG" alt="Variables"/>
 </p>
 
-**6.** Initialize the terraform providers using `terraform init` command.  <br />
+**6.** Initialize the terraform providers using `terraform init` command and check that the providers (**"Azure and NetApp Cloud Manager"**) were initialized successfully..  <br />
 
 ### Terraform init <br />
 <p align="center">
   <img src="https://github.com/jorgeedugona/CVOTerraformAzure/blob/main/images/AzureCVOTerraformInit.PNG" alt="terraform init"/>
 </p>
 
-**8.** Check that the providers (**"Azure and NetApp Cloud Manager"**) were initialized successfully.  <br />
-
-### Terraform init <br />
-<p align="center">
-  <img src="https://github.com/jorgeedugona/CVOTerraformAzure/blob/main/images/AzureCVOTerraformInit.PNG" alt="Terraform init"/>
-</p>
-
-**9.** Run `terraform plan` command.  <br />
+**7.** Run `terraform plan` command.  <br />
 
 ### Terraform plan <br />
 <p align="center">
   <img src="" alt="Terraform plan"/>
 </p>
 
-**10.** Run `terraform apply` command.  <br />
+**8.** Run `terraform apply` command.  <br />
 
 ### Terraform apply <br />
 <p align="center">
   <img src="https://github.com/jorgeedugona/CVOTerraformAzure/blob/main/images/AzureCVOTerraformApply.PNG" alt=""/>
 </p>
 
-**11.** Enter **YES** to accept the deployment.  <br />
+**9.** Enter **YES** to accept the deployment.  <br />
 
 ### Terraform apply <br />
 <p align="center">
   <img src="https://github.com/jorgeedugona/CVOTerraformAzure/blob/main/images/AzureCVOTerraformDeployment.PNG" alt=""/>
 </p>
 
-**12.** Wait until the deployment is finished, it usually takes 5-6mins. If this takes longer its likely to do with networking connectivity. Make sure that the subnet where the Cloud Connector is being deployed has internet outbound connectivity - check this [Link](https://docs.netapp.com/us-en/occm/reference_networking_azure.html#outbound-internet-access) for further details. if the deployment fails due to networking issues you would need to delete the VM manually and then run `terraform destroy` command as it is explain in [Page number 2](https://github.com/jorgeedugona/CVOTerraForm/wiki/Destroying-Cloud-Manager-Connector).  <br />
+**10.** Wait until the deployment is finished, it usually takes 5-6mins. If this takes longer its likely to do with networking connectivity. Make sure that the subnet where the Cloud Connector is being deployed has internet outbound connectivity - check this [Link](https://docs.netapp.com/us-en/occm/reference_networking_azure.html#outbound-internet-access) for further details. if the deployment fails due to networking issues you would need to delete the VM manually and then run `terraform destroy` command as it is explain in [Page number 2](https://github.com/jorgeedugona/CVOTerraForm/wiki/Destroying-Cloud-Manager-Connector).  <br />
 
 ### Deployment completed <br />
 <p align="center">
