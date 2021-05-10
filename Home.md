@@ -57,7 +57,17 @@ Welcome to the CVOTerraformAzure wiki!
   <img src="https://github.com/jorgeedugona/CVOTerraformAzure/blob/main/images/AzureCVOAccountID.PNG" alt="Azure Authentication"/>
 </p>
 
-**5.** Enter the Token, Location, Azure Subscription ID, Company Name, Resource Group Name, VNet Name, Subnet Name, Account ID, Public IP Address True/False, Username and Password  in the **"terraform.tfvars"**.  <br />
+**5.** Enter the following variables in the **"terraform.tfvars"** file:  <br />
+* Cloud Central account Token. <br />
+* Location. <br />
+* Azure Subscription ID. <br />
+* Company Name. <br />
+* Resource Group Name. <br />
+* VNet Name. <br /> 
+* Subnet Name. <br />
+* Account ID <br /> 
+* Public IP Address (True/False). <br /> 
+* Username and Password of the VM connector.  <br />
 
 ### Variables in terraform.tfvars <br />
 <p align="center">
@@ -68,35 +78,35 @@ Welcome to the CVOTerraformAzure wiki!
 
 ### Terraform init <br />
 <p align="center">
-  <img src="https://github.com/jorgeedugona/CVOTerraForm/blob/main/images/TerraformInit.png?raw=true" alt="terraform init"/>
+  <img src="" alt="terraform init"/>
 </p>
 
-**8.** Check that the providers (**"AWS and NetApp Cloud Manager"**) were initialized successfully.  <br />
+**8.** Check that the providers (**"Azure and NetApp Cloud Manager"**) were initialized successfully.  <br />
 
 ### Terraform init <br />
 <p align="center">
-  <img src="https://github.com/jorgeedugona/CVOTerraForm/blob/main/images/TerraformInit1.png?raw=true" alt="Terraform init"/>
+  <img src="" alt="Terraform init"/>
 </p>
 
 **9.** Run `terraform plan` command.  <br />
 
 ### Terraform plan <br />
 <p align="center">
-  <img src="https://github.com/jorgeedugona/CVOTerraForm/blob/main/images/TerraformPlan.png?raw=true" alt="Terraform plan"/>
+  <img src="" alt="Terraform plan"/>
 </p>
 
 **10.** Run `terraform apply` command.  <br />
 
 ### Terraform apply <br />
 <p align="center">
-  <img src="https://github.com/jorgeedugona/CVOTerraForm/blob/main/images/TerraformApply.png?raw=true" alt=""/>
+  <img src="" alt=""/>
 </p>
 
 **11.** Enter **YES** to accept the deployment.  <br />
 
 ### Terraform apply <br />
 <p align="center">
-  <img src="https://github.com/jorgeedugona/CVOTerraForm/blob/main/images/TerraformApply1.png?raw=true" alt=""/>
+  <img src="" alt=""/>
 </p>
 
 **12.** Wait until the deployment is finished, it usually takes 5-6mins. If this takes longer its likely to do with networking connectivity. Make sure that the subnet where the Cloud Connector is being deployed has internet outbound connectivity - check this [Link](https://docs.netapp.com/us-en/occm/reference_networking_cloud_manager.html#endpoints-to-manage-resources-in-aws) for further details. if the deployment fails due to networking issues you would need to delete the VM manually and then run `terraform destroy` command as it is explain in [Page number 2](https://github.com/jorgeedugona/CVOTerraForm/wiki/Destroying-Cloud-Manager-Connector).  <br />
